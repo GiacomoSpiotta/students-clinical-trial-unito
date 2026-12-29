@@ -1,0 +1,4 @@
+# Personal data of the students: never commit. Only the empty folder is kept.
+data/*
+!data/.gitkeep
+.venv

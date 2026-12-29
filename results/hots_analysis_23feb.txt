@@ -1,0 +1,24 @@
+ITEM-LEVEL HOTS AND LOTS, IMMEDIATE EXAM, ALL STUDENTS IN THE FILES
+
+Students by group recorded in the files
+  Teacher  n = 32   {'Economics': 27, 'Governance': 5}
+  AI-only  n = 31   {'Economics': 23, 'Governance': 8}
+  Hybrid   n = 25   {'Economics': 20, 'Governance': 5}
+  no group n =  2   {'Economics': 2}
+  Total: 90
+
+Proportion correct, M (SD)
+  Teacher  n = 32   LOTS 0.863 (0.093)   HOTS 0.740 (0.203)   HOTS - LOTS -0.123
+  AI-only  n = 31   LOTS 0.769 (0.101)   HOTS 0.688 (0.227)   HOTS - LOTS -0.081
+  Hybrid   n = 25   LOTS 0.780 (0.075)   HOTS 0.693 (0.253)   HOTS - LOTS -0.087
+
+Teacher versus AI-only
+  LOTS: difference = +0.093   Welch t(60.3) = +3.81   permutation p = 0.0008
+  HOTS: difference = +0.051   Welch t(59.8) = +0.95   permutation p = 0.4322
+  Difference in differences (HOTS - LOTS) = -0.042   permutation p = 0.4806
+  A positive value would mean a Teacher advantage specific to HOTS.
+
+Proportion correct in each scenario item
+  D.13 main claim of a text (analyse)       Teacher 0.406   AI-only 0.323   Hybrid 0.360
+  D.14 problem with the evidence (analyse)  Teacher 0.969   AI-only 0.871   Hybrid 0.840
+  D.15 diagnostic question (evaluate)       Teacher 0.844   AI-only 0.871   Hybrid 0.880

@@ -1,0 +1,9 @@
+outcome,exam,comparison,statistic,value
+lots,immediate,all_students,n,71
+lots,immediate,all_students,kr20,0.5295394349617423
+lots,immediate,all_students,ci95_low,0.3601623566747422
+lots,immediate,all_students,ci95_high,0.6387806025842417
+lots,delayed,all_students,n,73
+lots,delayed,all_students,kr20,0.753093975248198
+lots,delayed,all_students,ci95_low,0.6602639634527736
+lots,delayed,all_students,ci95_high,0.8129363783591798

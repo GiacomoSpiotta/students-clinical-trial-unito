@@ -1,0 +1,9 @@
+EQUIVALENCE OF TEACHER AND AI-EXPOSED ON HOTS (OPEN QUESTION)
+Specification       g           90% CI   Equivalent at +-0.2  +-0.3  +-0.4  +-0.5
+immediate       -0.27 [-0.67, +0.11]                 no    no    no    no
+delayed         -0.43 [-0.83, -0.05]                 no    no    no    no
+pooled          -0.39 [-0.78, -0.02]                 no    no    no    no
+
+A 'no' means that equivalence is not shown, not that a difference exists.
+
+Written: results/equivalence_test.csv

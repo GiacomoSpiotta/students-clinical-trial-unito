@@ -1,0 +1,22 @@
+TEACHER (n = 30) VERSUS AI-EXPOSED (n = 43)
+Outcome                    Exam       Teacher M (SD)    AI-exposed             g [95% CI]       p  Test
+Total score (0-30)         immediate    22.53 (2.87)  20.88 (2.92)   +0.56 [+0.10,+1.09]  0.0195  Welch t(63.2) = +2.40
+Total score (0-30)         delayed      22.37 (4.26)  22.58 (4.23)   -0.05 [-0.52,+0.41]  0.8324  Welch t(62.2) = -0.21
+LOTS (proportion correct)  immediate     0.84 (0.09)   0.76 (0.10)   +0.82 [+0.36,+1.38]  0.0010  exact permutation (Monte Carlo p = 0.0005)
+LOTS (proportion correct)  delayed       0.79 (0.15)   0.78 (0.15)   +0.08 [-0.38,+0.55]  0.7291  exact permutation (Monte Carlo p = 0.7352)
+HOTS (0-5)                 immediate     1.50 (1.28)   1.86 (1.36)   -0.27 [-0.75,+0.17]  0.2842  exact permutation (Monte Carlo p = 0.2843)
+HOTS (0-5)                 delayed       2.57 (1.22)   3.09 (1.21)   -0.43 [-0.91,+0.02]  0.0828  exact permutation (Monte Carlo p = 0.0833)
+
+BENJAMINI-HOCHBERG ADJUSTMENT ACROSS THE SIX TESTS
+Total score (0-30)         immediate p = 0.0195   adjusted p = 0.0585
+Total score (0-30)         delayed   p = 0.8324   adjusted p = 0.8324
+LOTS (proportion correct)  immediate p = 0.0010   adjusted p = 0.0058
+LOTS (proportion correct)  delayed   p = 0.7291   adjusted p = 0.8324
+HOTS (0-5)                 immediate p = 0.2842   adjusted p = 0.4263
+HOTS (0-5)                 delayed   p = 0.0828   adjusted p = 0.1656
+
+INTERACTION CONTRAST: (HOTS - LOTS), TEACHER - AI-EXPOSED, IN SD UNITS
+  immediate: -1.041 SD   permutation p = 0.0013   (HOTS relative to LOTS favours AI-exposed)
+  delayed  : -0.509 SD   permutation p = 0.0809   (HOTS relative to LOTS favours AI-exposed)
+
+Written: results/two_group_comparison.csv

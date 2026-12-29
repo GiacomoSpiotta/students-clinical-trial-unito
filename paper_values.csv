@@ -1,0 +1,416 @@
+analysis,outcome,exam,comparison,statistic,reported,location
+three_arm_comparison,lots,immediate,teacher,mean,0.84,Table 6
+three_arm_comparison,lots,immediate,teacher,sd,0.09,Table 6
+three_arm_comparison,lots,immediate,ai_only,mean,0.78,Table 6
+three_arm_comparison,lots,immediate,ai_only,sd,0.11,Table 6
+three_arm_comparison,lots,immediate,hybrid,mean,0.74,Table 6
+three_arm_comparison,lots,immediate,hybrid,sd,0.09,Table 6
+three_arm_comparison,lots,delayed,teacher,mean,0.79,Table 6
+three_arm_comparison,lots,delayed,teacher,sd,0.15,Table 6
+three_arm_comparison,lots,delayed,ai_only,mean,0.79,Table 6
+three_arm_comparison,lots,delayed,ai_only,sd,0.16,Table 6
+three_arm_comparison,lots,delayed,hybrid,mean,0.76,Table 6
+three_arm_comparison,lots,delayed,hybrid,sd,0.14,Table 6
+three_arm_comparison,hots,immediate,teacher,mean,1.50,Table 6
+three_arm_comparison,hots,immediate,teacher,sd,1.28,Table 6
+three_arm_comparison,hots,immediate,ai_only,mean,1.96,Table 6
+three_arm_comparison,hots,immediate,ai_only,sd,1.20,Table 6
+three_arm_comparison,hots,immediate,hybrid,mean,1.74,Table 6
+three_arm_comparison,hots,immediate,hybrid,sd,1.56,Table 6
+three_arm_comparison,hots,delayed,teacher,mean,2.57,Table 6
+three_arm_comparison,hots,delayed,teacher,sd,1.22,Table 6
+three_arm_comparison,hots,delayed,ai_only,mean,3.25,Table 6
+three_arm_comparison,hots,delayed,ai_only,sd,1.11,Table 6
+three_arm_comparison,hots,delayed,hybrid,mean,2.89,Table 6
+three_arm_comparison,hots,delayed,hybrid,sd,1.33,Table 6
+three_arm_comparison,total,immediate,teacher,mean,22.53,Table 6
+three_arm_comparison,total,immediate,teacher,sd,2.87,Table 6
+three_arm_comparison,total,immediate,ai_only,mean,21.38,Table 6
+three_arm_comparison,total,immediate,ai_only,sd,2.84,Table 6
+three_arm_comparison,total,immediate,hybrid,mean,20.26,Table 6
+three_arm_comparison,total,immediate,hybrid,sd,2.98,Table 6
+three_arm_comparison,total,delayed,teacher,mean,22.37,Table 6
+three_arm_comparison,total,delayed,teacher,sd,4.26,Table 6
+three_arm_comparison,total,delayed,ai_only,mean,23.08,Table 6
+three_arm_comparison,total,delayed,ai_only,sd,4.20,Table 6
+three_arm_comparison,total,delayed,hybrid,mean,21.95,Table 6
+three_arm_comparison,total,delayed,hybrid,sd,4.29,Table 6
+three_arm_comparison,lots,immediate,teacher,mean,0.84,Table A10
+three_arm_comparison,lots,immediate,teacher,sd,0.09,Table A10
+three_arm_comparison,lots,immediate,ai_only,mean,0.78,Table A10
+three_arm_comparison,lots,immediate,ai_only,sd,0.11,Table A10
+three_arm_comparison,lots,immediate,hybrid,mean,0.74,Table A10
+three_arm_comparison,lots,immediate,hybrid,sd,0.09,Table A10
+three_arm_comparison,lots,delayed,teacher,mean,0.79,Table A10
+three_arm_comparison,lots,delayed,teacher,sd,0.15,Table A10
+three_arm_comparison,lots,delayed,ai_only,mean,0.79,Table A10
+three_arm_comparison,lots,delayed,ai_only,sd,0.16,Table A10
+three_arm_comparison,lots,delayed,hybrid,mean,0.76,Table A10
+three_arm_comparison,lots,delayed,hybrid,sd,0.14,Table A10
+three_arm_comparison,hots,immediate,teacher,mean,1.50,Table A10
+three_arm_comparison,hots,immediate,teacher,sd,1.28,Table A10
+three_arm_comparison,hots,immediate,ai_only,mean,1.96,Table A10
+three_arm_comparison,hots,immediate,ai_only,sd,1.20,Table A10
+three_arm_comparison,hots,immediate,hybrid,mean,1.74,Table A10
+three_arm_comparison,hots,immediate,hybrid,sd,1.56,Table A10
+three_arm_comparison,hots,delayed,teacher,mean,2.57,Table A10
+three_arm_comparison,hots,delayed,teacher,sd,1.22,Table A10
+three_arm_comparison,hots,delayed,ai_only,mean,3.25,Table A10
+three_arm_comparison,hots,delayed,ai_only,sd,1.11,Table A10
+three_arm_comparison,hots,delayed,hybrid,mean,2.89,Table A10
+three_arm_comparison,hots,delayed,hybrid,sd,1.33,Table A10
+three_arm_comparison,total,immediate,teacher,mean,22.53,Table A10
+three_arm_comparison,total,immediate,teacher,sd,2.87,Table A10
+three_arm_comparison,total,immediate,ai_only,mean,21.38,Table A10
+three_arm_comparison,total,immediate,ai_only,sd,2.84,Table A10
+three_arm_comparison,total,immediate,hybrid,mean,20.26,Table A10
+three_arm_comparison,total,immediate,hybrid,sd,2.98,Table A10
+three_arm_comparison,total,delayed,teacher,mean,22.37,Table A10
+three_arm_comparison,total,delayed,teacher,sd,4.26,Table A10
+three_arm_comparison,total,delayed,ai_only,mean,23.08,Table A10
+three_arm_comparison,total,delayed,ai_only,sd,4.20,Table A10
+three_arm_comparison,total,delayed,hybrid,mean,21.95,Table A10
+three_arm_comparison,total,delayed,hybrid,sd,4.29,Table A10
+three_arm_comparison,lots,immediate,all_arms,f,6.79,Table A11
+three_arm_comparison,lots,immediate,all_arms,p,.002,Table A11
+three_arm_comparison,lots,immediate,all_arms,omega_sq,.137,Table A11
+three_arm_comparison,lots,immediate,all_arms,df1,2,Table A11
+three_arm_comparison,lots,immediate,all_arms,df2,70,Table A11
+three_arm_comparison,lots,immediate,teacher_vs_ai_only,mean_diff,0.06,Table A11
+three_arm_comparison,lots,immediate,teacher_vs_ai_only,p_tukey,.045,Table A11
+three_arm_comparison,lots,immediate,teacher_vs_ai_only,hedges_g,0.66,Table A11
+three_arm_comparison,lots,immediate,teacher_vs_ai_only,ci95_low,0.11,Table A11
+three_arm_comparison,lots,immediate,teacher_vs_ai_only,ci95_high,1.33,Table A11
+three_arm_comparison,lots,immediate,teacher_vs_hybrid,mean_diff,0.10,Table A11
+three_arm_comparison,lots,immediate,teacher_vs_hybrid,p_tukey,.002,Table A11
+three_arm_comparison,lots,immediate,teacher_vs_hybrid,hedges_g,1.02,Table A11
+three_arm_comparison,lots,immediate,teacher_vs_hybrid,ci95_low,0.50,Table A11
+three_arm_comparison,lots,immediate,teacher_vs_hybrid,ci95_high,1.67,Table A11
+three_arm_comparison,lots,immediate,ai_only_vs_hybrid,mean_diff,0.04,Table A11
+three_arm_comparison,lots,immediate,ai_only_vs_hybrid,p_tukey,.460,Table A11
+three_arm_comparison,lots,immediate,ai_only_vs_hybrid,hedges_g,0.36,Table A11
+three_arm_comparison,lots,immediate,ai_only_vs_hybrid,ci95_low,-0.26,Table A11
+three_arm_comparison,lots,immediate,ai_only_vs_hybrid,ci95_high,1.01,Table A11
+three_arm_comparison,lots,delayed,all_arms,f,0.29,Table A11
+three_arm_comparison,lots,delayed,all_arms,p,.752,Table A11
+three_arm_comparison,lots,delayed,all_arms,omega_sq,.000,Table A11
+three_arm_comparison,lots,delayed,all_arms,df1,2,Table A11
+three_arm_comparison,lots,delayed,all_arms,df2,70,Table A11
+three_arm_comparison,lots,delayed,teacher_vs_ai_only,mean_diff,0.00,Table A11
+three_arm_comparison,lots,delayed,teacher_vs_ai_only,p_tukey,.999,Table A11
+three_arm_comparison,lots,delayed,teacher_vs_ai_only,hedges_g,-0.01,Table A11
+three_arm_comparison,lots,delayed,teacher_vs_ai_only,ci95_low,-0.57,Table A11
+three_arm_comparison,lots,delayed,teacher_vs_ai_only,ci95_high,0.56,Table A11
+three_arm_comparison,lots,delayed,teacher_vs_hybrid,mean_diff,0.03,Table A11
+three_arm_comparison,lots,delayed,teacher_vs_hybrid,p_tukey,.779,Table A11
+three_arm_comparison,lots,delayed,teacher_vs_hybrid,hedges_g,0.20,Table A11
+three_arm_comparison,lots,delayed,teacher_vs_hybrid,ci95_low,-0.34,Table A11
+three_arm_comparison,lots,delayed,teacher_vs_hybrid,ci95_high,0.75,Table A11
+three_arm_comparison,lots,delayed,ai_only_vs_hybrid,mean_diff,0.03,Table A11
+three_arm_comparison,lots,delayed,ai_only_vs_hybrid,p_tukey,.780,Table A11
+three_arm_comparison,lots,delayed,ai_only_vs_hybrid,hedges_g,0.20,Table A11
+three_arm_comparison,lots,delayed,ai_only_vs_hybrid,ci95_low,-0.38,Table A11
+three_arm_comparison,lots,delayed,ai_only_vs_hybrid,ci95_high,0.84,Table A11
+three_arm_comparison,hots,immediate,all_arms,f,0.79,Table A11
+three_arm_comparison,hots,immediate,all_arms,p,.456,Table A11
+three_arm_comparison,hots,immediate,all_arms,omega_sq,.000,Table A11
+three_arm_comparison,hots,immediate,all_arms,df1,2,Table A11
+three_arm_comparison,hots,immediate,all_arms,df2,70,Table A11
+three_arm_comparison,hots,immediate,teacher_vs_ai_only,mean_diff,-0.46,Table A11
+three_arm_comparison,hots,immediate,teacher_vs_ai_only,p_tukey,.424,Table A11
+three_arm_comparison,hots,immediate,teacher_vs_ai_only,hedges_g,-0.34,Table A11
+three_arm_comparison,hots,immediate,teacher_vs_ai_only,ci95_low,-0.89,Table A11
+three_arm_comparison,hots,immediate,teacher_vs_ai_only,ci95_high,0.14,Table A11
+three_arm_comparison,hots,immediate,teacher_vs_hybrid,mean_diff,-0.24,Table A11
+three_arm_comparison,hots,immediate,teacher_vs_hybrid,p_tukey,.817,Table A11
+three_arm_comparison,hots,immediate,teacher_vs_hybrid,hedges_g,-0.18,Table A11
+three_arm_comparison,hots,immediate,teacher_vs_hybrid,ci95_low,-0.80,Table A11
+three_arm_comparison,hots,immediate,teacher_vs_hybrid,ci95_high,0.44,Table A11
+three_arm_comparison,hots,immediate,ai_only_vs_hybrid,mean_diff,0.22,Table A11
+three_arm_comparison,hots,immediate,ai_only_vs_hybrid,p_tukey,.851,Table A11
+three_arm_comparison,hots,immediate,ai_only_vs_hybrid,hedges_g,0.16,Table A11
+three_arm_comparison,hots,immediate,ai_only_vs_hybrid,ci95_low,-0.45,Table A11
+three_arm_comparison,hots,immediate,ai_only_vs_hybrid,ci95_high,0.83,Table A11
+three_arm_comparison,hots,delayed,all_arms,f,2.11,Table A11
+three_arm_comparison,hots,delayed,all_arms,p,.129,Table A11
+three_arm_comparison,hots,delayed,all_arms,omega_sq,.029,Table A11
+three_arm_comparison,hots,delayed,all_arms,df1,2,Table A11
+three_arm_comparison,hots,delayed,all_arms,df2,70,Table A11
+three_arm_comparison,hots,delayed,teacher_vs_ai_only,mean_diff,-0.68,Table A11
+three_arm_comparison,hots,delayed,teacher_vs_ai_only,p_tukey,.108,Table A11
+three_arm_comparison,hots,delayed,teacher_vs_ai_only,hedges_g,-0.56,Table A11
+three_arm_comparison,hots,delayed,teacher_vs_ai_only,ci95_low,-1.07,Table A11
+three_arm_comparison,hots,delayed,teacher_vs_ai_only,ci95_high,-0.07,Table A11
+three_arm_comparison,hots,delayed,teacher_vs_hybrid,mean_diff,-0.33,Table A11
+three_arm_comparison,hots,delayed,teacher_vs_hybrid,p_tukey,.630,Table A11
+three_arm_comparison,hots,delayed,teacher_vs_hybrid,hedges_g,-0.27,Table A11
+three_arm_comparison,hots,delayed,teacher_vs_hybrid,ci95_low,-0.87,Table A11
+three_arm_comparison,hots,delayed,teacher_vs_hybrid,ci95_high,0.33,Table A11
+three_arm_comparison,hots,delayed,ai_only_vs_hybrid,mean_diff,0.36,Table A11
+three_arm_comparison,hots,delayed,ai_only_vs_hybrid,p_tukey,.610,Table A11
+three_arm_comparison,hots,delayed,ai_only_vs_hybrid,hedges_g,0.29,Table A11
+three_arm_comparison,hots,delayed,ai_only_vs_hybrid,ci95_low,-0.31,Table A11
+three_arm_comparison,hots,delayed,ai_only_vs_hybrid,ci95_high,0.90,Table A11
+three_arm_comparison,total,immediate,all_arms,f,3.66,Table A11
+three_arm_comparison,total,immediate,all_arms,p,.031,Table A11
+three_arm_comparison,total,immediate,all_arms,omega_sq,.068,Table A11
+three_arm_comparison,total,immediate,all_arms,df1,2,Table A11
+three_arm_comparison,total,immediate,all_arms,df2,70,Table A11
+three_arm_comparison,total,immediate,teacher_vs_ai_only,mean_diff,1.16,Table A11
+three_arm_comparison,total,immediate,teacher_vs_ai_only,p_tukey,.315,Table A11
+three_arm_comparison,total,immediate,teacher_vs_ai_only,hedges_g,0.40,Table A11
+three_arm_comparison,total,immediate,teacher_vs_ai_only,ci95_low,-0.12,Table A11
+three_arm_comparison,total,immediate,teacher_vs_ai_only,ci95_high,0.98,Table A11
+three_arm_comparison,total,immediate,teacher_vs_hybrid,mean_diff,2.27,Table A11
+three_arm_comparison,total,immediate,teacher_vs_hybrid,p_tukey,.025,Table A11
+three_arm_comparison,total,immediate,teacher_vs_hybrid,hedges_g,0.78,Table A11
+three_arm_comparison,total,immediate,teacher_vs_hybrid,ci95_low,0.21,Table A11
+three_arm_comparison,total,immediate,teacher_vs_hybrid,ci95_high,1.44,Table A11
+three_arm_comparison,total,immediate,ai_only_vs_hybrid,mean_diff,1.11,Table A11
+three_arm_comparison,total,immediate,ai_only_vs_hybrid,p_tukey,.427,Table A11
+three_arm_comparison,total,immediate,ai_only_vs_hybrid,hedges_g,0.38,Table A11
+three_arm_comparison,total,immediate,ai_only_vs_hybrid,ci95_low,-0.22,Table A11
+three_arm_comparison,total,immediate,ai_only_vs_hybrid,ci95_high,1.01,Table A11
+three_arm_comparison,total,delayed,all_arms,f,0.40,Table A11
+three_arm_comparison,total,delayed,all_arms,p,.671,Table A11
+three_arm_comparison,total,delayed,all_arms,omega_sq,.000,Table A11
+three_arm_comparison,total,delayed,all_arms,df1,2,Table A11
+three_arm_comparison,total,delayed,all_arms,df2,70,Table A11
+three_arm_comparison,total,delayed,teacher_vs_ai_only,mean_diff,-0.72,Table A11
+three_arm_comparison,total,delayed,teacher_vs_ai_only,p_tukey,.812,Table A11
+three_arm_comparison,total,delayed,teacher_vs_ai_only,hedges_g,-0.17,Table A11
+three_arm_comparison,total,delayed,teacher_vs_ai_only,ci95_low,-0.71,Table A11
+three_arm_comparison,total,delayed,teacher_vs_ai_only,ci95_high,0.37,Table A11
+three_arm_comparison,total,delayed,teacher_vs_hybrid,mean_diff,0.42,Table A11
+three_arm_comparison,total,delayed,teacher_vs_hybrid,p_tukey,.940,Table A11
+three_arm_comparison,total,delayed,teacher_vs_hybrid,hedges_g,0.10,Table A11
+three_arm_comparison,total,delayed,teacher_vs_hybrid,ci95_low,-0.48,Table A11
+three_arm_comparison,total,delayed,teacher_vs_hybrid,ci95_high,0.69,Table A11
+three_arm_comparison,total,delayed,ai_only_vs_hybrid,mean_diff,1.14,Table A11
+three_arm_comparison,total,delayed,ai_only_vs_hybrid,p_tukey,.660,Table A11
+three_arm_comparison,total,delayed,ai_only_vs_hybrid,hedges_g,0.26,Table A11
+three_arm_comparison,total,delayed,ai_only_vs_hybrid,ci95_low,-0.31,Table A11
+three_arm_comparison,total,delayed,ai_only_vs_hybrid,ci95_high,0.90,Table A11
+three_arm_comparison,lots,immediate,all_arms,f,6.79,Table 7
+three_arm_comparison,lots,immediate,all_arms,p,.002,Table 7
+three_arm_comparison,lots,immediate,all_arms,omega_sq,.137,Table 7
+three_arm_comparison,lots,immediate,teacher_vs_ai_only,mean_diff,0.06,Table 7
+three_arm_comparison,lots,immediate,teacher_vs_ai_only,p_tukey,.045,Table 7
+three_arm_comparison,lots,immediate,teacher_vs_ai_only,hedges_g,0.66,Table 7
+three_arm_comparison,lots,immediate,teacher_vs_ai_only,ci95_low,0.11,Table 7
+three_arm_comparison,lots,immediate,teacher_vs_ai_only,ci95_high,1.33,Table 7
+three_arm_comparison,lots,immediate,teacher_vs_hybrid,mean_diff,0.10,Table 7
+three_arm_comparison,lots,immediate,teacher_vs_hybrid,p_tukey,.002,Table 7
+three_arm_comparison,lots,immediate,teacher_vs_hybrid,hedges_g,1.02,Table 7
+three_arm_comparison,lots,immediate,teacher_vs_hybrid,ci95_low,0.50,Table 7
+three_arm_comparison,lots,immediate,teacher_vs_hybrid,ci95_high,1.67,Table 7
+three_arm_comparison,lots,immediate,ai_only_vs_hybrid,mean_diff,0.04,Table 7
+three_arm_comparison,lots,immediate,ai_only_vs_hybrid,p_tukey,.460,Table 7
+three_arm_comparison,lots,immediate,ai_only_vs_hybrid,hedges_g,0.36,Table 7
+three_arm_comparison,lots,immediate,ai_only_vs_hybrid,ci95_low,-0.26,Table 7
+three_arm_comparison,lots,immediate,ai_only_vs_hybrid,ci95_high,1.01,Table 7
+three_arm_comparison,lots,delayed,all_arms,f,0.29,Table 7
+three_arm_comparison,lots,delayed,all_arms,p,.752,Table 7
+three_arm_comparison,lots,delayed,all_arms,omega_sq,.000,Table 7
+three_arm_comparison,lots,delayed,teacher_vs_ai_only,mean_diff,0.00,Table 7
+three_arm_comparison,lots,delayed,teacher_vs_ai_only,p_tukey,.999,Table 7
+three_arm_comparison,lots,delayed,teacher_vs_ai_only,hedges_g,-0.01,Table 7
+three_arm_comparison,lots,delayed,teacher_vs_ai_only,ci95_low,-0.57,Table 7
+three_arm_comparison,lots,delayed,teacher_vs_ai_only,ci95_high,0.56,Table 7
+three_arm_comparison,lots,delayed,teacher_vs_hybrid,mean_diff,0.03,Table 7
+three_arm_comparison,lots,delayed,teacher_vs_hybrid,p_tukey,.779,Table 7
+three_arm_comparison,lots,delayed,teacher_vs_hybrid,hedges_g,0.20,Table 7
+three_arm_comparison,lots,delayed,teacher_vs_hybrid,ci95_low,-0.34,Table 7
+three_arm_comparison,lots,delayed,teacher_vs_hybrid,ci95_high,0.75,Table 7
+three_arm_comparison,lots,delayed,ai_only_vs_hybrid,mean_diff,0.03,Table 7
+three_arm_comparison,lots,delayed,ai_only_vs_hybrid,p_tukey,.780,Table 7
+three_arm_comparison,lots,delayed,ai_only_vs_hybrid,hedges_g,0.20,Table 7
+three_arm_comparison,lots,delayed,ai_only_vs_hybrid,ci95_low,-0.38,Table 7
+three_arm_comparison,lots,delayed,ai_only_vs_hybrid,ci95_high,0.84,Table 7
+three_arm_comparison,hots,immediate,all_arms,f,0.79,Table 7
+three_arm_comparison,hots,immediate,all_arms,p,.456,Table 7
+three_arm_comparison,hots,immediate,all_arms,omega_sq,.000,Table 7
+three_arm_comparison,hots,immediate,teacher_vs_ai_only,mean_diff,-0.46,Table 7
+three_arm_comparison,hots,immediate,teacher_vs_ai_only,p_tukey,.424,Table 7
+three_arm_comparison,hots,immediate,teacher_vs_ai_only,hedges_g,-0.34,Table 7
+three_arm_comparison,hots,immediate,teacher_vs_ai_only,ci95_low,-0.89,Table 7
+three_arm_comparison,hots,immediate,teacher_vs_ai_only,ci95_high,0.14,Table 7
+three_arm_comparison,hots,immediate,teacher_vs_hybrid,mean_diff,-0.24,Table 7
+three_arm_comparison,hots,immediate,teacher_vs_hybrid,p_tukey,.817,Table 7
+three_arm_comparison,hots,immediate,teacher_vs_hybrid,hedges_g,-0.18,Table 7
+three_arm_comparison,hots,immediate,teacher_vs_hybrid,ci95_low,-0.80,Table 7
+three_arm_comparison,hots,immediate,teacher_vs_hybrid,ci95_high,0.44,Table 7
+three_arm_comparison,hots,immediate,ai_only_vs_hybrid,mean_diff,0.22,Table 7
+three_arm_comparison,hots,immediate,ai_only_vs_hybrid,p_tukey,.851,Table 7
+three_arm_comparison,hots,immediate,ai_only_vs_hybrid,hedges_g,0.16,Table 7
+three_arm_comparison,hots,immediate,ai_only_vs_hybrid,ci95_low,-0.45,Table 7
+three_arm_comparison,hots,immediate,ai_only_vs_hybrid,ci95_high,0.83,Table 7
+three_arm_comparison,hots,delayed,all_arms,f,2.11,Table 7
+three_arm_comparison,hots,delayed,all_arms,p,.129,Table 7
+three_arm_comparison,hots,delayed,all_arms,omega_sq,.029,Table 7
+three_arm_comparison,hots,delayed,teacher_vs_ai_only,mean_diff,-0.68,Table 7
+three_arm_comparison,hots,delayed,teacher_vs_ai_only,p_tukey,.108,Table 7
+three_arm_comparison,hots,delayed,teacher_vs_ai_only,hedges_g,-0.56,Table 7
+three_arm_comparison,hots,delayed,teacher_vs_ai_only,ci95_low,-1.07,Table 7
+three_arm_comparison,hots,delayed,teacher_vs_ai_only,ci95_high,-0.07,Table 7
+three_arm_comparison,hots,delayed,teacher_vs_hybrid,mean_diff,-0.33,Table 7
+three_arm_comparison,hots,delayed,teacher_vs_hybrid,p_tukey,.630,Table 7
+three_arm_comparison,hots,delayed,teacher_vs_hybrid,hedges_g,-0.27,Table 7
+three_arm_comparison,hots,delayed,teacher_vs_hybrid,ci95_low,-0.87,Table 7
+three_arm_comparison,hots,delayed,teacher_vs_hybrid,ci95_high,0.33,Table 7
+three_arm_comparison,hots,delayed,ai_only_vs_hybrid,mean_diff,0.36,Table 7
+three_arm_comparison,hots,delayed,ai_only_vs_hybrid,p_tukey,.610,Table 7
+three_arm_comparison,hots,delayed,ai_only_vs_hybrid,hedges_g,0.29,Table 7
+three_arm_comparison,hots,delayed,ai_only_vs_hybrid,ci95_low,-0.31,Table 7
+three_arm_comparison,hots,delayed,ai_only_vs_hybrid,ci95_high,0.90,Table 7
+three_arm_comparison,total,immediate,all_arms,f,3.66,Table 7
+three_arm_comparison,total,immediate,all_arms,p,.031,Table 7
+three_arm_comparison,total,immediate,all_arms,omega_sq,.068,Table 7
+three_arm_comparison,total,immediate,teacher_vs_ai_only,mean_diff,1.16,Table 7
+three_arm_comparison,total,immediate,teacher_vs_ai_only,p_tukey,.315,Table 7
+three_arm_comparison,total,immediate,teacher_vs_ai_only,hedges_g,0.40,Table 7
+three_arm_comparison,total,immediate,teacher_vs_ai_only,ci95_low,-0.12,Table 7
+three_arm_comparison,total,immediate,teacher_vs_ai_only,ci95_high,0.98,Table 7
+three_arm_comparison,total,immediate,teacher_vs_hybrid,mean_diff,2.27,Table 7
+three_arm_comparison,total,immediate,teacher_vs_hybrid,p_tukey,.025,Table 7
+three_arm_comparison,total,immediate,teacher_vs_hybrid,hedges_g,0.78,Table 7
+three_arm_comparison,total,immediate,teacher_vs_hybrid,ci95_low,0.21,Table 7
+three_arm_comparison,total,immediate,teacher_vs_hybrid,ci95_high,1.44,Table 7
+three_arm_comparison,total,immediate,ai_only_vs_hybrid,mean_diff,1.11,Table 7
+three_arm_comparison,total,immediate,ai_only_vs_hybrid,p_tukey,.427,Table 7
+three_arm_comparison,total,immediate,ai_only_vs_hybrid,hedges_g,0.38,Table 7
+three_arm_comparison,total,immediate,ai_only_vs_hybrid,ci95_low,-0.22,Table 7
+three_arm_comparison,total,immediate,ai_only_vs_hybrid,ci95_high,1.01,Table 7
+three_arm_comparison,total,delayed,all_arms,f,0.40,Table 7
+three_arm_comparison,total,delayed,all_arms,p,.671,Table 7
+three_arm_comparison,total,delayed,all_arms,omega_sq,.000,Table 7
+three_arm_comparison,total,delayed,teacher_vs_ai_only,mean_diff,-0.72,Table 7
+three_arm_comparison,total,delayed,teacher_vs_ai_only,p_tukey,.812,Table 7
+three_arm_comparison,total,delayed,teacher_vs_ai_only,hedges_g,-0.17,Table 7
+three_arm_comparison,total,delayed,teacher_vs_ai_only,ci95_low,-0.71,Table 7
+three_arm_comparison,total,delayed,teacher_vs_ai_only,ci95_high,0.37,Table 7
+three_arm_comparison,total,delayed,teacher_vs_hybrid,mean_diff,0.42,Table 7
+three_arm_comparison,total,delayed,teacher_vs_hybrid,p_tukey,.940,Table 7
+three_arm_comparison,total,delayed,teacher_vs_hybrid,hedges_g,0.10,Table 7
+three_arm_comparison,total,delayed,teacher_vs_hybrid,ci95_low,-0.48,Table 7
+three_arm_comparison,total,delayed,teacher_vs_hybrid,ci95_high,0.69,Table 7
+three_arm_comparison,total,delayed,ai_only_vs_hybrid,mean_diff,1.14,Table 7
+three_arm_comparison,total,delayed,ai_only_vs_hybrid,p_tukey,.660,Table 7
+three_arm_comparison,total,delayed,ai_only_vs_hybrid,hedges_g,0.26,Table 7
+three_arm_comparison,total,delayed,ai_only_vs_hybrid,ci95_low,-0.31,Table 7
+three_arm_comparison,total,delayed,ai_only_vs_hybrid,ci95_high,0.90,Table 7
+two_group_comparison,total,immediate,teacher,mean,22.53,"Section 4, delayed examination"
+two_group_comparison,total,immediate,ai_exposed,mean,20.88,"Section 4, delayed examination"
+two_group_comparison,total,immediate,teacher_vs_ai_exposed,df,63.2,"Section 4, delayed examination"
+two_group_comparison,total,immediate,teacher_vs_ai_exposed,t,2.40,"Section 4, delayed examination"
+two_group_comparison,total,immediate,teacher_vs_ai_exposed,p,.020,"Section 4, delayed examination"
+two_group_comparison,total,immediate,teacher_vs_ai_exposed,hedges_g,0.56,"Section 4, delayed examination"
+two_group_comparison,total,delayed,teacher,mean,22.37,"Section 4, delayed examination"
+two_group_comparison,total,delayed,ai_exposed,mean,22.58,"Section 4, delayed examination"
+two_group_comparison,total,delayed,teacher_vs_ai_exposed,p,.83,"Section 4, delayed examination"
+two_group_comparison,total,immediate,teacher,n,30,Table A9
+two_group_comparison,total,immediate,teacher,mean,22.53,Table A9
+two_group_comparison,total,immediate,teacher,sd,2.87,Table A9
+two_group_comparison,total,immediate,ai_exposed,n,43,Table A9
+two_group_comparison,total,immediate,ai_exposed,mean,20.88,Table A9
+two_group_comparison,total,immediate,ai_exposed,sd,2.92,Table A9
+two_group_comparison,total,immediate,teacher,mean,22.53,Table 5
+two_group_comparison,total,immediate,teacher,sd,2.87,Table 5
+two_group_comparison,total,immediate,ai_exposed,mean,20.88,Table 5
+two_group_comparison,total,immediate,ai_exposed,sd,2.92,Table 5
+two_group_comparison,total,immediate,teacher_vs_ai_exposed,t,2.40,Table 5
+two_group_comparison,total,immediate,teacher_vs_ai_exposed,df,63.2,Table 5
+two_group_comparison,total,immediate,teacher_vs_ai_exposed,p,.020,Table 5
+two_group_comparison,total,immediate,teacher_vs_ai_exposed,hedges_g,0.56,Table 5
+two_group_comparison,total,immediate,teacher_vs_ai_exposed,t,2.40,Table A9
+two_group_comparison,total,immediate,teacher_vs_ai_exposed,df,63.2,Table A9
+two_group_comparison,total,immediate,teacher_vs_ai_exposed,p,.020,Table A9
+two_group_comparison,total,immediate,teacher_vs_ai_exposed,hedges_g,0.56,Table A9
+change_between_exams,total,change,ai_exposed,mean,1.70,"Section 4, delayed examination"
+change_between_exams,total,change,teacher,mean,-0.17,"Section 4, delayed examination"
+change_between_exams,total,change,ai_exposed,ci95_low,0.56,"Section 4, delayed examination"
+change_between_exams,total,change,ai_exposed,ci95_high,2.84,"Section 4, delayed examination"
+change_between_exams,total,change,ai_exposed,df,42,"Section 4, delayed examination"
+change_between_exams,total,change,ai_exposed,t,3.01,"Section 4, delayed examination"
+change_between_exams,total,change,ai_exposed,p,.004,"Section 4, delayed examination"
+change_between_exams,total,change,teacher,ci95_low,-1.67,"Section 4, delayed examination"
+change_between_exams,total,change,teacher,ci95_high,1.33,"Section 4, delayed examination"
+change_between_exams,total,change,teacher,df,29,"Section 4, delayed examination"
+change_between_exams,total,change,teacher,t,-0.23,"Section 4, delayed examination"
+change_between_exams,total,change,teacher,p,.822,"Section 4, delayed examination"
+change_between_exams,total,change,ai_exposed_minus_teacher,mean,1.86,"Section 4, delayed examination"
+change_between_exams,total,change,ai_exposed_minus_teacher,ci95_low,0.01,"Section 4, delayed examination"
+change_between_exams,total,change,ai_exposed_minus_teacher,ci95_high,3.72,"Section 4, delayed examination"
+change_between_exams,total,change,ai_exposed_minus_teacher,df,59.2,"Section 4, delayed examination"
+change_between_exams,total,change,ai_exposed_minus_teacher,t,2.01,"Section 4, delayed examination"
+change_between_exams,total,change,ai_exposed_minus_teacher,p,.049,"Section 4, delayed examination"
+change_between_exams,total,change,ai_only,mean,1.71,"Section 4, delayed examination"
+change_between_exams,total,change,hybrid,mean,1.68,"Section 4, delayed examination"
+change_between_exams,hots,change,ai_exposed,mean,1.23,"Section 4, delayed examination"
+change_between_exams,hots,change,teacher,mean,1.07,"Section 4, delayed examination"
+change_between_exams,lots_points,change,ai_exposed,mean,0.47,"Section 4, delayed examination"
+change_between_exams,lots_points,change,teacher,mean,-1.23,"Section 4, delayed examination"
+change_between_exams,lots_points,change,ai_exposed,p,.403,"Section 4, delayed examination"
+change_between_exams,lots_points,change,teacher,p,.074,"Section 4, delayed examination"
+two_group_comparison,lots,immediate,teacher,mean,.84,"Section 4, LOTS and HOTS"
+two_group_comparison,lots,immediate,ai_exposed,mean,.76,"Section 4, LOTS and HOTS"
+two_group_comparison,lots,immediate,teacher_vs_ai_exposed,hedges_g,0.82,"Section 4, LOTS and HOTS"
+two_group_comparison,lots,immediate,teacher_vs_ai_exposed,ci95_low,0.36,"Section 4, LOTS and HOTS"
+two_group_comparison,lots,immediate,teacher_vs_ai_exposed,ci95_high,1.38,"Section 4, LOTS and HOTS"
+two_group_comparison,lots,immediate,teacher_vs_ai_exposed,p,.001,"Section 4, LOTS and HOTS"
+two_group_comparison,hots,immediate,teacher_vs_ai_exposed,hedges_g,-0.27,"Section 4, LOTS and HOTS"
+two_group_comparison,hots,immediate,teacher_vs_ai_exposed,p,.28,"Section 4, LOTS and HOTS"
+two_group_comparison,interaction,immediate,teacher_vs_ai_exposed,contrast,-1.04,"Section 4, LOTS and HOTS"
+two_group_comparison,interaction,immediate,teacher_vs_ai_exposed,p,.001,"Section 4, LOTS and HOTS"
+two_group_comparison,lots,delayed,teacher,mean,.79,"Section 4, LOTS and HOTS"
+two_group_comparison,lots,delayed,ai_exposed,mean,.78,"Section 4, LOTS and HOTS"
+two_group_comparison,lots,delayed,teacher_vs_ai_exposed,hedges_g,0.08,"Section 4, LOTS and HOTS"
+two_group_comparison,lots,delayed,teacher_vs_ai_exposed,p,.73,"Section 4, LOTS and HOTS"
+two_group_comparison,hots,delayed,teacher_vs_ai_exposed,hedges_g,-0.43,"Section 4, LOTS and HOTS"
+two_group_comparison,hots,delayed,teacher_vs_ai_exposed,p,.083,"Section 4, LOTS and HOTS"
+two_group_comparison,interaction,delayed,teacher_vs_ai_exposed,contrast,-0.51,"Section 4, LOTS and HOTS"
+two_group_comparison,interaction,delayed,teacher_vs_ai_exposed,p,.081,"Section 4, LOTS and HOTS"
+lots_item_subsets,lots_22_items,immediate,teacher_vs_ai_exposed,hedges_g,0.78,"Section 4, LOTS and HOTS"
+lots_item_subsets,lots_22_items,immediate,teacher_vs_ai_exposed,ci95_low,0.31,"Section 4, LOTS and HOTS"
+lots_item_subsets,lots_22_items,immediate,teacher_vs_ai_exposed,ci95_high,1.35,"Section 4, LOTS and HOTS"
+lots_item_subsets,lots_22_items,immediate,teacher_vs_ai_exposed,p,.002,"Section 4, LOTS and HOTS"
+lots_item_subsets,lots_22_items,delayed,teacher_vs_ai_exposed,hedges_g,0.11,"Section 4, LOTS and HOTS"
+lots_item_subsets,lots_22_items,delayed,teacher_vs_ai_exposed,ci95_low,-0.35,"Section 4, LOTS and HOTS"
+lots_item_subsets,lots_22_items,delayed,teacher_vs_ai_exposed,ci95_high,0.58,"Section 4, LOTS and HOTS"
+lots_item_subsets,lots_22_items,delayed,teacher_vs_ai_exposed,p,.64,"Section 4, LOTS and HOTS"
+two_group_comparison,lots,immediate,teacher_vs_ai_exposed,p_bh,.006,"Section 4, Analytic strategy"
+two_group_comparison,total,immediate,teacher_vs_ai_exposed,p_bh,.059,"Section 4, Analytic strategy"
+equivalence_test,hots,immediate,teacher_vs_ai_exposed,ci90_low,-0.67,"Section 4, equivalence"
+equivalence_test,hots,delayed,teacher_vs_ai_exposed,ci90_low,-0.83,"Section 4, equivalence"
+equivalence_test,hots,pooled,teacher_vs_ai_exposed,ci90_low,-0.78,"Section 4, equivalence"
+equivalence_test,hots,immediate,teacher_vs_ai_exposed,equivalent_0.2,0,"Section 4, equivalence"
+equivalence_test,hots,immediate,teacher_vs_ai_exposed,equivalent_0.3,0,"Section 4, equivalence"
+equivalence_test,hots,immediate,teacher_vs_ai_exposed,equivalent_0.4,0,"Section 4, equivalence"
+equivalence_test,hots,immediate,teacher_vs_ai_exposed,equivalent_0.5,0,"Section 4, equivalence"
+equivalence_test,hots,delayed,teacher_vs_ai_exposed,equivalent_0.2,0,"Section 4, equivalence"
+equivalence_test,hots,delayed,teacher_vs_ai_exposed,equivalent_0.3,0,"Section 4, equivalence"
+equivalence_test,hots,delayed,teacher_vs_ai_exposed,equivalent_0.4,0,"Section 4, equivalence"
+equivalence_test,hots,delayed,teacher_vs_ai_exposed,equivalent_0.5,0,"Section 4, equivalence"
+equivalence_test,hots,pooled,teacher_vs_ai_exposed,equivalent_0.2,0,"Section 4, equivalence"
+equivalence_test,hots,pooled,teacher_vs_ai_exposed,equivalent_0.3,0,"Section 4, equivalence"
+equivalence_test,hots,pooled,teacher_vs_ai_exposed,equivalent_0.4,0,"Section 4, equivalence"
+equivalence_test,hots,pooled,teacher_vs_ai_exposed,equivalent_0.5,0,"Section 4, equivalence"
+equivalence_test,hots,immediate,teacher_vs_ai_exposed,hedges_g,-0.27,Figure 5
+equivalence_test,hots,immediate,teacher_vs_ai_exposed,ci90_low,-0.67,Figure 5
+equivalence_test,hots,immediate,teacher_vs_ai_exposed,ci90_high,0.11,Figure 5
+equivalence_test,hots,delayed,teacher_vs_ai_exposed,hedges_g,-0.43,Figure 5
+equivalence_test,hots,delayed,teacher_vs_ai_exposed,ci90_low,-0.83,Figure 5
+equivalence_test,hots,delayed,teacher_vs_ai_exposed,ci90_high,-0.05,Figure 5
+equivalence_test,hots,pooled,teacher_vs_ai_exposed,hedges_g,-0.39,Figure 5
+equivalence_test,hots,pooled,teacher_vs_ai_exposed,ci90_low,-0.78,Figure 5
+equivalence_test,hots,pooled,teacher_vs_ai_exposed,ci90_high,-0.02,Figure 5
+moderation_ability,lots,immediate,gpa_interaction,p,.42,Annex A.8
+moderation_ability,lots,immediate,school_interaction,p,.79,Annex A.8
+reliability_kr20,lots,immediate,all_students,kr20,.53,Section 3
+reliability_kr20,lots,immediate,all_students,ci95_low,.36,Section 3
+reliability_kr20,lots,immediate,all_students,ci95_high,.64,Section 3
+reliability_kr20,lots,immediate,all_students,n,71,Section 3
+reliability_kr20,lots,delayed,all_students,kr20,.75,Section 3
+reliability_kr20,lots,delayed,all_students,ci95_low,.66,Section 3
+reliability_kr20,lots,delayed,all_students,ci95_high,.81,Section 3
+reliability_kr20,lots,delayed,all_students,n,73,Section 3

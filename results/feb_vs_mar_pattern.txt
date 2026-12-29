@@ -1,0 +1,22 @@
+ITEM-LEVEL CHANGE FROM THE IMMEDIATE TO THE DELAYED EXAM
+Students with item data in both exams: 71   {'Teacher': 29, 'AI-only': 23, 'Hybrid': 19}
+
+CHANGE WITHIN ARMS (also reflects the different difficulty of the exams)
+Teacher (n = 29)
+  LOTS         0.859 -> 0.791   change = -0.068   paired p = 0.0186
+  HOTS-narrow  0.759 -> 0.828   change = +0.069   paired p = 0.3687
+  HOTS-broad   0.766 -> 0.814   change = +0.048   paired p = 0.4881
+AI-only (n = 23)
+  LOTS         0.798 -> 0.796   change = -0.002   paired p = 1.0000
+  HOTS-narrow  0.739 -> 0.855   change = +0.116   paired p = 0.1884
+  HOTS-broad   0.713 -> 0.870   change = +0.157   paired p = 0.0290
+Hybrid (n = 19)
+  LOTS         0.774 -> 0.737   change = -0.037   paired p = 0.3404
+  HOTS-narrow  0.684 -> 0.860   change = +0.175   paired p = 0.0136
+  HOTS-broad   0.611 -> 0.863   change = +0.253   paired p = 0.0003
+
+DIFFERENCE IN CHANGE, TEACHER - AI-EXPOSED
+  LOTS         Teacher -0.068   AI-exposed -0.018   difference = -0.050   p = 0.1734
+  HOTS-narrow  Teacher +0.069   AI-exposed +0.143   difference = -0.074   p = 0.3768
+  HOTS-broad   Teacher +0.048   AI-exposed +0.200   difference = -0.152   p = 0.0311
+  A negative value means that AI-exposed students gained more.

@@ -1,0 +1,12 @@
+Figure R1, mean total score (0-30):
+  Teacher  n = 30   immediate 22.53   delayed 22.37
+  AI       n = 43   immediate 20.88   delayed 22.58
+Figure R2, LOTS (proportion of closed items correct):
+  immediate Teacher 0.841   AI-exposed 0.761   g = +0.82   exact p = 0.0010
+  delayed   Teacher 0.792   AI-exposed 0.780   g = +0.08   exact p = 0.7291
+Figure R3 (Figure 5 of the paper), HOTS, g [90% CI]:
+  immediate g = -0.27  [-0.67, +0.11]   equivalent: no
+  delayed   g = -0.43  [-0.83, -0.05]   equivalent: no
+  pooled    g = -0.39  [-0.78, -0.02]   equivalent: no
+
+Written: figures/Figure_R1, Figure_R2, Figure_R3 (.png and .pdf)

@@ -1,0 +1,17 @@
+CHANGE WITHIN GROUPS (DELAYED - IMMEDIATE)
+Outcome                      Group         n         Change [95% CI]  Test
+Total score (0-30)           teacher      30   -0.17 [-1.67, +1.33]  paired t(29) = -0.23, p = 0.822
+Total score (0-30)           ai_exposed   43   +1.70 [+0.56, +2.84]  paired t(42) = +3.01, p = 0.004
+Closed items (0-25 points)   teacher      30   -1.23 [-2.59, +0.13]  paired t(29) = -1.85, p = 0.074
+Closed items (0-25 points)   ai_exposed   43   +0.47 [-0.65, +1.58]  paired t(42) = +0.85, p = 0.403
+Open question (0-5 points)   teacher      30   +1.07 [+0.60, +1.54]  paired t(29) = +4.65, p < 0.001
+Open question (0-5 points)   ai_exposed   43   +1.23 [+0.89, +1.57]  paired t(42) = +7.29, p < 0.001
+
+MEAN CHANGE IN TOTAL SCORE, BY AI-SUPPORTED ARM
+  AI-only  n = 24   +1.71
+  Hybrid   n = 19   +1.68
+
+DIFFERENCE IN CHANGE, TOTAL SCORE (AI-EXPOSED - TEACHER)
+  +1.86 [0.01, 3.72]   Welch t(59.2) = 2.01, p = 0.049
+
+Written: results/change_between_exams.csv

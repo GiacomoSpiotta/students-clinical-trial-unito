@@ -1,0 +1,61 @@
+TEACHER, AI-ONLY AND HYBRID (LOTS as proportion of closed items correct)
+
+LOTS, immediate exam
+  Teacher  n = 30   M = 0.8413   SD = 0.0869
+  AI-only  n = 24   M = 0.7767   SD = 0.1131
+  Hybrid   n = 19   M = 0.7411   SD = 0.0898
+  ANOVA F(2, 70) = 6.7872, p = 0.0020, omega squared = 0.1369
+  Teacher - AI-only  difference = +0.0647   Tukey p = 0.0454   g = +0.6596 [+0.1060, +1.3260]
+  Teacher - Hybrid   difference = +0.1003   Tukey p = 0.0021   g = +1.0228 [+0.4983, +1.6669]
+  AI-only - Hybrid   difference = +0.0356   Tukey p = 0.4596   g = +0.3633 [-0.2627, +1.0099]
+
+LOTS, delayed exam
+  Teacher  n = 30   M = 0.7920   SD = 0.1487
+  AI-only  n = 24   M = 0.7933   SD = 0.1641
+  Hybrid   n = 19   M = 0.7621   SD = 0.1369
+  ANOVA F(2, 70) = 0.2865, p = 0.7517, omega squared = 0.0000
+  Teacher - AI-only  difference = -0.0013   Tukey p = 0.9994   g = -0.0087 [-0.5736, +0.5589]
+  Teacher - Hybrid   difference = +0.0299   Tukey p = 0.7789   g = +0.1957 [-0.3433, +0.7545]
+  AI-only - Hybrid   difference = +0.0312   Tukey p = 0.7799   g = +0.2044 [-0.3788, +0.8385]
+
+HOTS, immediate exam
+  Teacher  n = 30   M = 1.5000   SD = 1.2798
+  AI-only  n = 24   M = 1.9583   SD = 1.1971
+  Hybrid   n = 19   M = 1.7368   SD = 1.5579
+  ANOVA F(2, 70) = 0.7940, p = 0.4560, omega squared = 0.0000
+  Teacher - AI-only  difference = -0.4583   Tukey p = 0.4243   g = -0.3405 [-0.8918, +0.1421]
+  Teacher - Hybrid   difference = -0.2368   Tukey p = 0.8170   g = -0.1759 [-0.8044, +0.4408]
+  AI-only - Hybrid   difference = +0.2215   Tukey p = 0.8511   g = +0.1645 [-0.4466, +0.8332]
+
+HOTS, delayed exam
+  Teacher  n = 30   M = 2.5667   SD = 1.2229
+  AI-only  n = 24   M = 3.2500   SD = 1.1132
+  Hybrid   n = 19   M = 2.8947   SD = 1.3289
+  ANOVA F(2, 70) = 2.1050, p = 0.1295, omega squared = 0.0294
+  Teacher - AI-only  difference = -0.6833   Tukey p = 0.1079   g = -0.5555 [-1.0746, -0.0670]
+  Teacher - Hybrid   difference = -0.3281   Tukey p = 0.6299   g = -0.2667 [-0.8724, +0.3310]
+  AI-only - Hybrid   difference = +0.3553   Tukey p = 0.6103   g = +0.2888 [-0.3094, +0.8966]
+
+TOTAL, immediate exam
+  Teacher  n = 30   M = 22.5333   SD = 2.8736
+  AI-only  n = 24   M = 21.3750   SD = 2.8409
+  Hybrid   n = 19   M = 20.2632   SD = 2.9785
+  ANOVA F(2, 70) = 3.6627, p = 0.0307, omega squared = 0.0680
+  Teacher - AI-only  difference = +1.1583   Tukey p = 0.3147   g = +0.3965 [-0.1221, +0.9836]
+  Teacher - Hybrid   difference = +2.2702   Tukey p = 0.0247   g = +0.7770 [+0.2054, +1.4397]
+  AI-only - Hybrid   difference = +1.1118   Tukey p = 0.4266   g = +0.3805 [-0.2198, +1.0078]
+
+TOTAL, delayed exam
+  Teacher  n = 30   M = 22.3667   SD = 4.2628
+  AI-only  n = 24   M = 23.0833   SD = 4.2006
+  Hybrid   n = 19   M = 21.9474   SD = 4.2879
+  ANOVA F(2, 70) = 0.4016, p = 0.6708, omega squared = 0.0000
+  Teacher - AI-only  difference = -0.7167   Tukey p = 0.8119   g = -0.1669 [-0.7089, +0.3657]
+  Teacher - Hybrid   difference = +0.4193   Tukey p = 0.9395   g = +0.0976 [-0.4818, +0.6931]
+  AI-only - Hybrid   difference = +1.1360   Tukey p = 0.6605   g = +0.2645 [-0.3147, +0.8964]
+
+CLOSED ITEMS IN POINTS (0-25), M (SD)
+  immediate: Teacher 21.03 (2.17)   AI-only 19.42 (2.83)   Hybrid 18.53 (2.25)
+  delayed  : Teacher 19.80 (3.72)   AI-only 19.83 (4.10)   Hybrid 19.05 (3.42)
+
+Written: results/three_arm_comparison.csv

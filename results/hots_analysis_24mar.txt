@@ -1,0 +1,30 @@
+ITEM-LEVEL HOTS AND LOTS, DELAYED EXAM
+Students analysed: 73   outside the final sample: 10
+
+Means by arm (item sets: proportion correct; open question: 0-5)
+  Teacher  n = 30   LOTS 0.788   HOTS-narrow 0.822   HOTS-broad 0.813   open question 2.567
+  AI-only  n = 24   LOTS 0.777   HOTS-narrow 0.833   HOTS-broad 0.858   open question 3.250
+  Hybrid   n = 19   LOTS 0.737   HOTS-narrow 0.860   HOTS-broad 0.863   open question 2.895
+
+Teacher versus AI-only
+  LOTS          difference = +0.011   g = +0.07 [-0.49,+0.62]   p = 0.8085
+  HOTS-narrow   difference = -0.011   g = -0.04 [-0.56,+0.52]   p = 1.0000
+  HOTS-broad    difference = -0.045   g = -0.19 [-0.65,+0.36]   p = 0.5631
+  Open question difference = -0.683   g = -0.57 [-1.09,-0.07]   p = 0.0419  (CI excludes 0)
+  Difference in differences (HOTS-narrow - LOTS) = -0.022   p = 0.7104
+  Difference in differences (HOTS-broad - LOTS) = -0.056   p = 0.2891
+
+Teacher versus AI-exposed
+  LOTS          difference = +0.029   g = +0.19 [-0.27,+0.65]   p = 0.4333
+  HOTS-narrow   difference = -0.023   g = -0.10 [-0.56,+0.39]   p = 0.7352
+  HOTS-broad    difference = -0.047   g = -0.21 [-0.66,+0.29]   p = 0.3879
+  Open question difference = -0.526   g = -0.43 [-0.91,+0.03]   p = 0.0835
+  Difference in differences (HOTS-narrow - LOTS) = -0.051   p = 0.2854
+  Difference in differences (HOTS-broad - LOTS) = -0.076   p = 0.0928
+
+Proportion correct in each HOTS-broad item, Teacher / AI-exposed
+  D.9  question to avoid (apply)      0.833 / 0.884   difference = -0.050
+  D.14 logical error in a text        0.900 / 0.884   difference = +0.016
+  D.15 missing information in a text  0.833 / 0.884   difference = -0.050
+  D.16 how a board should proceed     0.733 / 0.767   difference = -0.034
+  D.18 dramatic example (apply)       0.767 / 0.884   difference = -0.117

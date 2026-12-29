@@ -1,0 +1,18 @@
+MODERATION BY PRIOR ABILITY, LOTS ON THE IMMEDIATE EXAM
+
+Interaction tests
+  Condition x GPA (per SD within course)     : -0.0189   permutation p = 0.4233
+  Teacher effect in liceo - technical schools: -0.0141   permutation p = 0.7854
+
+Subgroups, descriptive only (Teacher / AI-exposed)
+  gpa_low          n = 14 / 22   M = 0.857 / 0.747   g = +1.10 [+0.47,+2.11]  p = 0.0028
+  gpa_high         n = 16 / 21   M = 0.828 / 0.775   g = +0.52 [-0.11,+1.30]  p = 0.1273
+  gpa_raw_low      n = 14 / 20   M = 0.820 / 0.754   g = +0.59 [-0.07,+1.47]  p = 0.0936
+  gpa_raw_high     n = 16 / 23   M = 0.860 / 0.767   g = +1.05 [+0.50,+1.80]  p = 0.0031
+  school_liceo     n = 17 / 29   M = 0.838 / 0.763   g = +0.76                p = 0.0162
+  school_technical n = 13 / 14   M = 0.846 / 0.757   g = +0.85                p = 0.0399
+  gpa: GPA standardized within course; gpa_raw: GPA as recorded.
+  If the half with the larger effect changes with the split rule, the
+  subgroups do not identify a moderation effect.
+
+Written: results/moderation_ability.csv

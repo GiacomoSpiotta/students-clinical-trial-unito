@@ -1,0 +1,13 @@
+CONSISTENCY OF THE PER-ITEM FILES WITH THE RECORDED SCORES
+  immediate: the 25 items add up to the recorded score for all 71 students
+  delayed  : the 25 items add up to the recorded score for all 73 students
+
+PROPORTION CORRECT BY SUBSET OF CLOSED ITEMS (Teacher / AI-exposed)
+  lots_22_items    immediate n = 29 / 42   M = 0.851 / 0.769   g = +0.78 [+0.31,+1.35]   exact p = 0.0019 (Monte Carlo 0.0018)
+  lots_22_items    delayed   n = 30 / 43   M = 0.788 / 0.771   g = +0.11 [-0.35,+0.58]   exact p = 0.6435 (Monte Carlo 0.6427)
+  lots_20_items    immediate n = 29 / 42   M = 0.859 / 0.787   g = +0.72 [+0.25,+1.28]   exact p = 0.0039 (Monte Carlo 0.0036)
+  lots_20_items    delayed   n = 30 / 43   M = 0.787 / 0.759   g = +0.18 [-0.28,+0.63]   exact p = 0.4609 (Monte Carlo 0.4648)
+  hots_mc_3_items  immediate n = 29 / 42   M = 0.759 / 0.714   g = +0.20 [-0.26,+0.68]   exact p = 0.4720 (Monte Carlo 0.4729)
+  hots_mc_3_items  delayed   n = 30 / 43   M = 0.822 / 0.845   g = -0.10 [-0.56,+0.39]   exact p = 0.7336 (Monte Carlo 0.7331)
+
+Written: results/lots_item_subsets.csv

@@ -1,0 +1,16 @@
+Where in the paper                checked  matching
+Table 6                                36        36
+Table A10                              36        36
+Table A11                             120       120
+Table 7                               108       108
+Section 4, delayed examination         35        35
+Table A9                               10        10
+Table 5                                 8         8
+Section 4, LOTS and HOTS               26        26
+Section 4, Analytic strategy            2         2
+Section 4, equivalence                 15        15
+Figure 5                                9         9
+Annex A.8                               2         2
+Section 3                               8         8
+Total                                 415       415
+All values reported in the paper are reproduced.

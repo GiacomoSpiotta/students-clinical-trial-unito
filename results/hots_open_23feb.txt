@@ -1,0 +1,19 @@
+OPEN QUESTION AS MEASURE OF HOTS, IMMEDIATE EXAM
+
+Arm        n    Open (HOTS)   Closed (LOTS)   Total
+Teacher   30    1.50 (1.28)    21.03 (2.17)   22.53
+AI-only   24    1.96 (1.20)    19.42 (2.83)   21.38
+Hybrid    19    1.74 (1.56)    18.53 (2.25)   20.26
+
+Teacher versus AI-only
+  Open (HOTS)   difference = -0.458   Cohen's d = -0.37   p = 0.1933
+  Closed (LOTS) difference = +1.617   Cohen's d = +0.65   p = 0.0217
+
+Difference in differences on z-scores, (HOTS - LOTS), Teacher - AI-only
+  -0.964 SD   permutation p = 0.0084
+  A positive value would mean a Teacher advantage specific to HOTS.
+
+Students with 0 points on the open question
+  Teacher  9/30 = 30%
+  AI-only  4/24 = 17%
+  Hybrid   6/19 = 32%

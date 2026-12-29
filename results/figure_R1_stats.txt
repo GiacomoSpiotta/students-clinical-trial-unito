@@ -1,0 +1,11 @@
+TOTAL SCORE (0-30), TEACHER VERSUS AI-EXPOSED
+
+Immediate exam
+  Teacher    n = 30   M = 22.53   SD = 2.87
+  AI-exposed n = 43   M = 20.88   SD = 2.92
+  Welch t(63.2) = 2.40   p = 0.0195   Cohen's d = 0.57   Hedges' g = 0.56
+
+Delayed exam
+  Teacher    n = 30   M = 22.37   SD = 4.26
+  AI-exposed n = 43   M = 22.58   SD = 4.23
+  Welch t(62.2) = -0.21   p = 0.8324   Cohen's d = -0.05   Hedges' g = -0.05
